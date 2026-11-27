@@ -1,0 +1,1966 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ورشة الحمد لصيانة الغسالات</title>
+    <meta
+      name="description"
+      content="ورشة الحمد لصيانة الغسالات في السوق القديم بالمعادي، القاهرة. صيانة، بيع، شراء واستبدال الغسالات يومياً من 12 ظهراً حتى 10 مساءً."
+    />
+    <meta property="og:title" content="ورشة الحمد لصيانة الغسالات" />
+    <meta
+      property="og:description"
+      content="صيانة، بيع، شراء واستبدال الغسالات في مكان واحد بالمعادي، القاهرة."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts: Tajawal (400, 500, 700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- LocalBusiness Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "ورشة الحمد لصيانة الغسالات",
+        "telephone": "+201122737570",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "السوق القديم - المعادي",
+          "addressLocality": "القاهرة",
+          "addressCountry": "EG"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Saturday",
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "12:00",
+            "closes": "22:00"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Pre-paint theme initialization to prevent light/dark flash -->
+    <script>
+      (function () {
+        var theme = "light";
+        try {
+          var saved = localStorage.getItem("alhamd-theme");
+          if (saved === "dark" || saved === "light") {
+            theme = saved;
+          } else if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            theme = "dark";
+          }
+        } catch (e) {
+          if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            theme = "dark";
+          }
+        }
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+
+    <style>
+      /* =====================================================================
+         Design Tokens & Base Setup
+         ===================================================================== */
+      :root {
+        color-scheme: light;
+        --bg: #F6F4EF;
+        --surface: #FFFFFF;
+        --text: #1F2A37;
+        --muted: #566271;
+        --border: #E2DED5;
+        --accent: #1F4B73;
+        --accent-hover: #173A5A;
+        --accent-text: #1F4B73;
+        --accent-text-hover: #173A5A;
+        --whatsapp: #1A7F4B;
+        --whatsapp-hover: #14633A;
+        --whatsapp-text: #1A7F4B;
+        --whatsapp-text-hover: #14633A;
+        --placeholder: #EDEAE3;
+        --on-accent: #FFFFFF;
+        --on-whatsapp: #FFFFFF;
+        --on-overlay: #F8FAFC;
+        --radius-md: 8px;
+        --radius-photo: 6px;
+        --container-max: 1100px;
+        --transition-fast: 150ms ease;
+      }
+
+      html[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #11151B;
+        --surface: #1A2029;
+        --text: #ECEEF2;
+        --muted: #A3AFBE;
+        --border: #2B3442;
+        --accent: #2D679B;
+        --accent-hover: #245683;
+        --accent-text: #7AB3E6;
+        --accent-text-hover: #9BC7EE;
+        --whatsapp: #1A7F4B;
+        --whatsapp-hover: #14633A;
+        --whatsapp-text: #4CC384;
+        --whatsapp-text-hover: #6AD49B;
+        --placeholder: #161C24;
+        --on-accent: #FFFFFF;
+        --on-whatsapp: #FFFFFF;
+        --on-overlay: #F8FAFC;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: "Tajawal", Tahoma, system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 1.8;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        text-align: start;
+        overflow-x: clip;
+      }
+
+      body.lightbox-open {
+        overflow: hidden;
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      figure,
+      ul {
+        margin: 0;
+      }
+
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+        font-size: inherit;
+        color: inherit;
+      }
+
+      /* Strictly preserve original aspect ratio on all real photos */
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      /* Accessible keyboard focus indicator */
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--accent-text);
+        outline-offset: 3px;
+      }
+
+      /* Screen-reader skip link */
+      .skip-link {
+        position: absolute;
+        inset-block-start: -100px;
+        inset-inline-start: 1rem;
+        z-index: 100;
+        padding-block: 0.625rem;
+        padding-inline: 1rem;
+        background-color: var(--accent);
+        color: var(--on-accent);
+        border-radius: var(--radius-md);
+        font-weight: 700;
+      }
+
+      .skip-link:focus {
+        inset-block-start: 0.75rem;
+      }
+
+      /* Layout Container */
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: clamp(1rem, 3vw, 2rem);
+      }
+
+      /* Inline SVG Icons */
+      .icon {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+        display: inline-block;
+      }
+
+      .icon-lg {
+        width: 26px;
+        height: 26px;
+        flex-shrink: 0;
+        display: inline-block;
+      }
+
+      /* =====================================================================
+         1. Header
+         ===================================================================== */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background-color: var(--surface);
+        border-block-end: 1px solid var(--border);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        min-height: 64px;
+        padding-block: 0.5rem;
+      }
+
+      .brand-name {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: clamp(0.9rem, 3.2vw, 1.15rem);
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.4;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color var(--transition-fast);
+      }
+
+      .brand-name:hover {
+        color: var(--accent-text);
+      }
+
+      /* Desktop anchor navigation (hidden on mobile; no hamburger menu) */
+      .site-nav {
+        display: none;
+      }
+
+      .nav-list {
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+      }
+
+      .nav-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding-inline: 0.75rem;
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--muted);
+        border-radius: var(--radius-md);
+        white-space: nowrap;
+        transition: color var(--transition-fast), background-color var(--transition-fast);
+      }
+
+      .nav-link:hover {
+        color: var(--accent-text);
+        background-color: var(--bg);
+      }
+
+      /* Header right-side actions (theme toggle + mobile call button) */
+      .header-actions {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        flex-shrink: 0;
+      }
+
+      /* Light / Dark theme toggle icon button */
+      .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        flex-shrink: 0;
+        transition:
+          color var(--transition-fast),
+          border-color var(--transition-fast),
+          background-color var(--transition-fast);
+      }
+
+      .theme-toggle:hover {
+        color: var(--accent-text);
+        border-color: var(--accent-text);
+      }
+
+      .theme-toggle .icon-sun {
+        display: none;
+      }
+
+      html[data-theme="dark"] .theme-toggle .icon-sun {
+        display: inline-block;
+      }
+
+      html[data-theme="dark"] .theme-toggle .icon-moon {
+        display: none;
+      }
+
+      /* Mobile header call button */
+      .header-call-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.35rem;
+        min-height: 44px;
+        padding-inline: 0.75rem;
+        background-color: var(--accent);
+        color: var(--on-accent);
+        border: 1px solid var(--accent);
+        border-radius: var(--radius-md);
+        font-size: 0.88rem;
+        font-weight: 700;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color var(--transition-fast), border-color var(--transition-fast);
+      }
+
+      .header-call-btn:hover {
+        background-color: var(--accent-hover);
+        border-color: var(--accent-hover);
+      }
+
+      @media (min-width: 820px) {
+        .header-inner {
+          gap: 1rem;
+        }
+
+        .site-nav {
+          display: block;
+        }
+
+        .header-call-btn {
+          display: none;
+        }
+      }
+
+      /* =====================================================================
+         2. Hero Section
+         ===================================================================== */
+      .hero {
+        padding-block: clamp(3rem, 7vw, 5.25rem);
+        border-block-end: 1px solid var(--border);
+      }
+
+      .hero-content {
+        max-width: 46rem;
+      }
+
+      .hero-title {
+        font-size: clamp(1.85rem, 4.8vw, 2.85rem);
+        font-weight: 700;
+        line-height: 1.35;
+        color: var(--text);
+        text-wrap: balance;
+      }
+
+      .hero-tagline {
+        margin-block-start: 1rem;
+        font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+        color: var(--muted);
+        max-width: 40rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.875rem;
+        margin-block-start: 1.75rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        min-height: 48px;
+        padding-block: 0.65rem;
+        padding-inline: 1.5rem;
+        border-radius: var(--radius-md);
+        font-size: 1rem;
+        font-weight: 700;
+        white-space: nowrap;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition:
+          background-color var(--transition-fast),
+          border-color var(--transition-fast),
+          color var(--transition-fast);
+      }
+
+      .btn-primary {
+        background-color: var(--accent);
+        border-color: var(--accent);
+        color: var(--on-accent);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--accent-hover);
+        border-color: var(--accent-hover);
+      }
+
+      .btn-whatsapp {
+        background-color: var(--whatsapp);
+        border-color: var(--whatsapp);
+        color: var(--on-whatsapp);
+      }
+
+      .btn-whatsapp:hover {
+        background-color: var(--whatsapp-hover);
+        border-color: var(--whatsapp-hover);
+      }
+
+      .hero-hours {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-block-start: 1.5rem;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+
+      /* =====================================================================
+         Shared Section Structure
+         ===================================================================== */
+      .page-section {
+        padding-block: clamp(2.75rem, 6vw, 4.5rem);
+        border-block-end: 1px solid var(--border);
+        scroll-margin-top: 72px;
+      }
+
+      .page-section:last-of-type {
+        border-block-end: 0;
+      }
+
+      .section-heading {
+        font-size: clamp(1.4rem, 3vw, 1.85rem);
+        font-weight: 700;
+        line-height: 1.4;
+        color: var(--text);
+        margin-block-end: 1.75rem;
+      }
+
+      /* =====================================================================
+         3. Services Section ("خدماتنا")
+         ===================================================================== */
+      .services-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      @media (min-width: 580px) {
+        .services-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (min-width: 960px) {
+        .services-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+
+      .service-card {
+        display: flex;
+        flex-direction: column;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.35rem;
+      }
+
+      .service-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: var(--radius-md);
+        background-color: var(--bg);
+        border: 1px solid var(--border);
+        color: var(--accent-text);
+        margin-block-end: 1rem;
+      }
+
+      .service-title {
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--text);
+        margin-block-end: 0.45rem;
+      }
+
+      .service-desc {
+        font-size: 0.95rem;
+        color: var(--muted);
+        margin-block-end: 1.25rem;
+        flex-grow: 1;
+      }
+
+      .service-wa-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        min-height: 44px;
+        padding-block-start: 0.75rem;
+        border-block-start: 1px solid var(--border);
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: var(--whatsapp-text);
+        transition: color var(--transition-fast);
+      }
+
+      .service-wa-link:hover {
+        color: var(--whatsapp-text-hover);
+      }
+
+      /* =====================================================================
+         4, 5, 6. Galleries (Placeholders, Masonry, Before & After)
+         ===================================================================== */
+
+      /* Empty state placeholders ONLY (4:3 dashed cards) */
+      .placeholder-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .placeholder-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .placeholder-card {
+        aspect-ratio: 4 / 3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1.25rem;
+        background-color: var(--placeholder);
+        border: 1.5px dashed var(--border);
+        border-color: color-mix(in srgb, var(--muted) 38%, var(--border));
+        border-radius: var(--radius-md);
+        color: var(--muted);
+        text-align: center;
+      }
+
+      .placeholder-text {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--muted);
+      }
+
+      /* Masonry layout for Inventory and Workshop galleries */
+      .masonry-gallery {
+        column-width: 260px;
+        column-gap: 16px;
+      }
+
+      .gallery-item {
+        break-inside: avoid;
+        margin-block-end: 16px;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 8px;
+        transition: border-color var(--transition-fast);
+      }
+
+      .gallery-item:hover {
+        border-color: var(--accent-text);
+      }
+
+      .photo-trigger {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        padding: 0;
+        border: 0;
+        background-color: transparent;
+        cursor: pointer;
+        text-align: start;
+      }
+
+      .photo-trigger img {
+        border-radius: var(--radius-photo);
+      }
+
+      .gallery-caption {
+        margin-block-start: 0.55rem;
+        padding-inline: 0.25rem;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      /* Before & After side-by-side pairs */
+      .ba-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+
+      .ba-card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1rem;
+      }
+
+      .ba-pair {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        align-items: start;
+      }
+
+      @media (min-width: 640px) {
+        .ba-pair {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .ba-side {
+        min-width: 0;
+      }
+
+      .ba-label {
+        display: block;
+        margin-block-end: 0.5rem;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      .ba-caption {
+        margin-block-start: 0.85rem;
+        padding-block-start: 0.75rem;
+        border-block-start: 1px solid var(--border);
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+
+      /* =====================================================================
+         7. Contact Section ("تواصل معنا")
+         ===================================================================== */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .contact-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .contact-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.9rem;
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.25rem;
+      }
+
+      .contact-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: var(--radius-md);
+        background-color: var(--bg);
+        border: 1px solid var(--border);
+        color: var(--accent-text);
+        flex-shrink: 0;
+      }
+
+      .contact-icon-wa {
+        color: var(--whatsapp-text);
+      }
+
+      .contact-body {
+        min-width: 0;
+      }
+
+      .contact-label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--muted);
+        margin-block-end: 0.1rem;
+      }
+
+      .contact-value {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--text);
+      }
+
+      .contact-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: var(--accent-text);
+        transition: color var(--transition-fast);
+      }
+
+      .contact-link:hover {
+        color: var(--accent-text-hover);
+      }
+
+      .contact-link-wa {
+        color: var(--whatsapp-text);
+      }
+
+      .contact-link-wa:hover {
+        color: var(--whatsapp-text-hover);
+      }
+
+      /* =====================================================================
+         8. Footer
+         ===================================================================== */
+      .site-footer {
+        background-color: var(--surface);
+        border-block-start: 1px solid var(--border);
+        padding-block-start: 2.25rem;
+        /* Extra bottom clearance so the floating WhatsApp button never covers footer text */
+        padding-block-end: 6rem;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      @media (min-width: 700px) {
+        .footer-grid {
+          grid-template-columns: 1.4fr 1fr;
+          align-items: start;
+        }
+      }
+
+      .footer-name {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--text);
+        margin-block-end: 0.4rem;
+      }
+
+      .footer-address {
+        font-style: normal;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .footer-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+
+      .footer-phone {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        font-weight: 700;
+        color: var(--accent-text);
+        transition: color var(--transition-fast);
+      }
+
+      .footer-phone:hover {
+        color: var(--accent-text-hover);
+      }
+
+      /* =====================================================================
+         Floating WhatsApp Button
+         ===================================================================== */
+      .floating-wa {
+        position: fixed;
+        inset-block-end: 20px;
+        inset-inline-end: 20px;
+        z-index: 30;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background-color: var(--whatsapp);
+        color: var(--on-whatsapp);
+        border: 2px solid var(--bg);
+        transition: background-color var(--transition-fast), border-color var(--transition-fast);
+      }
+
+      .floating-wa:hover {
+        background-color: var(--whatsapp-hover);
+      }
+
+      .floating-wa:focus-visible {
+        outline: 2px solid var(--accent-text);
+        outline-offset: 3px;
+      }
+
+      /* =====================================================================
+         Minimal Lightbox (No Animation)
+         ===================================================================== */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+        overflow-y: auto;
+        background-color: rgba(15, 23, 35, 0.92);
+      }
+
+      .lightbox[hidden] {
+        display: none;
+      }
+
+      .lightbox-close {
+        position: fixed;
+        inset-block-start: 16px;
+        inset-inline-end: 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: var(--radius-md);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        background-color: rgba(15, 23, 35, 0.85);
+        color: var(--on-overlay);
+        cursor: pointer;
+        transition: background-color var(--transition-fast);
+      }
+
+      .lightbox-close:hover {
+        background-color: rgba(31, 42, 55, 0.95);
+      }
+
+      .lightbox-close:focus-visible {
+        outline: 2px solid var(--on-overlay);
+        outline-offset: 3px;
+      }
+
+      .lightbox-figure {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 100%;
+        max-height: 100%;
+      }
+
+      .lightbox-img {
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: 90vh;
+        border-radius: var(--radius-photo);
+      }
+
+      .lightbox-caption {
+        margin-block-start: 0.75rem;
+        color: var(--on-overlay);
+        font-size: 0.95rem;
+        text-align: center;
+        max-width: 60ch;
+      }
+
+      .lightbox-caption[hidden] {
+        display: none;
+      }
+
+      /* =====================================================================
+         Reduced Motion Preference
+         ===================================================================== */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- ===================================================================
+         1. Header
+         =================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-name">ورشة الحمد لصيانة الغسالات</a>
+
+        <nav class="site-nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#services">خدماتنا</a></li>
+            <li><a class="nav-link" href="#inventory">المعرض</a></li>
+            <li><a class="nav-link" href="#before-after">قبل وبعد</a></li>
+            <li><a class="nav-link" href="#workshop">الورشة</a></li>
+            <li><a class="nav-link" href="#contact">تواصل معنا</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="تفعيل الوضع الداكن"
+            aria-pressed="false"
+            title="تفعيل الوضع الداكن"
+          >
+            <svg
+              class="icon icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="icon icon-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+
+          <a class="header-call-btn" href="tel:01122737570">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            <span>اتصل الآن</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- =================================================================
+           2. Hero Section
+           ================================================================= -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-content">
+            <h1 id="hero-heading" class="hero-title">ورشة الحمد لصيانة الغسالات</h1>
+            <p class="hero-tagline">
+              صيانة، بيع، شراء واستبدال الغسالات في مكان واحد بالمعادي.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:01122737570">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+                <span>اتصل الآن</span>
+              </a>
+
+              <a
+                class="btn btn-whatsapp"
+                href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B3%D8%A7%D9%84%D8%A7%D8%AA."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+                <span>واتساب</span>
+              </a>
+            </div>
+
+            <p class="hero-hours">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15.5 14" />
+              </svg>
+              <span>يومياً من 12 ظهراً حتى 10 مساءً</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           3. Services Section ("خدماتنا")
+           ================================================================= -->
+      <section id="services" class="page-section" aria-labelledby="services-heading">
+        <div class="container">
+          <h2 id="services-heading" class="section-heading">خدماتنا</h2>
+
+          <div class="services-grid">
+            <!-- الصيانة -->
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                  />
+                </svg>
+              </div>
+              <h3 class="service-title">الصيانة</h3>
+              <p class="service-desc">فحص وإصلاح أعطال الغسالات.</p>
+              <a
+                class="service-wa-link"
+                href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+                <span>استفسر عبر واتساب</span>
+              </a>
+            </article>
+
+            <!-- البيع -->
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="4" y="2" width="16" height="20" rx="2" />
+                  <line x1="4" y1="7" x2="20" y2="7" />
+                  <circle cx="12" cy="14" r="4" />
+                  <line x1="8" y1="4.5" x2="8.01" y2="4.5" />
+                  <line x1="11" y1="4.5" x2="11.01" y2="4.5" />
+                </svg>
+              </div>
+              <h3 class="service-title">البيع</h3>
+              <p class="service-desc">
+                غسالات متاحة للبيع في المعرض ويمكنك معاينتها قبل الشراء.
+              </p>
+              <a
+                class="service-wa-link"
+                href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B9."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+                <span>استفسر عبر واتساب</span>
+              </a>
+            </article>
+
+            <!-- الشراء -->
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="6" width="20" height="12" rx="2" />
+                  <circle cx="12" cy="12" r="2.5" />
+                  <path d="M6 12h.01M18 12h.01" />
+                </svg>
+              </div>
+              <h3 class="service-title">الشراء</h3>
+              <p class="service-desc">نشتري غسالتك بعد معاينتها وتقدير سعرها.</p>
+              <a
+                class="service-wa-link"
+                href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+                <span>استفسر عبر واتساب</span>
+              </a>
+            </article>
+
+            <!-- الاستبدال -->
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="17 2 21 6 17 10" />
+                  <path d="M3 6h18" />
+                  <polyline points="7 22 3 18 7 14" />
+                  <path d="M21 18H3" />
+                </svg>
+              </div>
+              <h3 class="service-title">الاستبدال</h3>
+              <p class="service-desc">استبدل غسالتك القديمة بأخرى من المعرض.</p>
+              <a
+                class="service-wa-link"
+                href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+                <span>استفسر عبر واتساب</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           4. Gallery: الغسالات المتاحة بالمعرض
+           ================================================================= -->
+      <section id="inventory" class="page-section" aria-labelledby="inventory-heading">
+        <div class="container">
+          <h2 id="inventory-heading" class="section-heading">
+            الغسالات المتاحة بالمعرض
+          </h2>
+          <div id="gallery-inventory" data-gallery="inventory"></div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           5. Gallery: أعمالنا قبل وبعد الصيانة
+           ================================================================= -->
+      <section
+        id="before-after"
+        class="page-section"
+        aria-labelledby="before-after-heading"
+      >
+        <div class="container">
+          <h2 id="before-after-heading" class="section-heading">
+            أعمالنا قبل وبعد الصيانة
+          </h2>
+          <div id="gallery-before-after" data-gallery="beforeAfter"></div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           6. Gallery: من داخل الورشة
+           ================================================================= -->
+      <section id="workshop" class="page-section" aria-labelledby="workshop-heading">
+        <div class="container">
+          <h2 id="workshop-heading" class="section-heading">من داخل الورشة</h2>
+          <div id="gallery-workshop" data-gallery="workshop"></div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           7. Contact Section ("تواصل معنا")
+           ================================================================= -->
+      <section id="contact" class="page-section" aria-labelledby="contact-heading">
+        <div class="container">
+          <h2 id="contact-heading" class="section-heading">تواصل معنا</h2>
+
+          <div class="contact-grid">
+            <!-- Phone -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label">الهاتف</p>
+                <p class="contact-value">
+                  <a class="contact-link" href="tel:01122737570">
+                    <bdi dir="ltr">01122737570</bdi>
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-card">
+              <div class="contact-icon contact-icon-wa" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                </svg>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label">واتساب</p>
+                <p class="contact-value">
+                  <a
+                    class="contact-link contact-link-wa"
+                    href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B3%D8%A7%D9%84%D8%A7%D8%AA."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <bdi dir="ltr">01122737570</bdi>
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label">العنوان</p>
+                <p class="contact-value">السوق القديم - المعادي، القاهرة</p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <polyline points="12 7 12 12 15.5 14" />
+                </svg>
+              </div>
+              <div class="contact-body">
+                <p class="contact-label">مواعيد العمل</p>
+                <p class="contact-value">يومياً من 12 ظهراً حتى 10 مساءً</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         8. Footer
+         =================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-name">ورشة الحمد لصيانة الغسالات</p>
+            <address class="footer-address">السوق القديم - المعادي، القاهرة</address>
+          </div>
+
+          <div class="footer-meta">
+            <p>يومياً من 12 ظهراً حتى 10 مساءً</p>
+            <p>
+              <a class="footer-phone" href="tel:01122737570">
+                <bdi dir="ltr">01122737570</bdi>
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================================
+         Floating WhatsApp Button
+         =================================================================== -->
+    <a
+      class="floating-wa"
+      href="https://wa.me/201122737570?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%B1%D8%B4%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B3%D8%A7%D9%84%D8%A7%D8%AA."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="تواصل عبر واتساب"
+    >
+      <svg
+        class="icon-lg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+        />
+      </svg>
+    </a>
+
+    <!-- ===================================================================
+         Minimal Lightbox Dialog
+         =================================================================== -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="عرض الصورة بالحجم الكامل"
+      hidden
+    >
+      <button
+        type="button"
+        id="lightbox-close"
+        class="lightbox-close"
+        aria-label="إغلاق الصورة"
+      >
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption" class="lightbox-caption" hidden></figcaption>
+      </figure>
+    </div>
+
+    <script>
+      /* =====================================================================
+         GALLERIES Configuration
+         - inventory / workshop item:
+           { src: "images/inventory-01.jpg", alt: "وصف مختصر للصورة", caption: "" }
+         - beforeAfter item:
+           {
+             before: { src: "images/ba-01-before.jpg", alt: "وصف الصورة قبل الصيانة" },
+             after:  { src: "images/ba-01-after.jpg",  alt: "وصف الصورة بعد الصيانة" },
+             caption: ""
+           }
+         ===================================================================== */
+      const GALLERIES = {
+        inventory: [
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_746_a66ca677.jpg",
+            alt: "غسالة أوتوماتيك بيضاء بباب أمامي ومفتاحي تحكم دائريين",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_673_3949e945.jpg",
+            alt: "غسالة أوتوماتيك فضية بباب أمامي بإطار لامع وشاشة رقمية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_879_37bbfa25.jpg",
+            alt: "غسالتان أوتوماتيك فضيتان معروضتان خلف واجهة زجاجية بالمعرض",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_268_1d156658.jpg",
+            alt: "غسالة أوتوماتيك رمادية بباب أمامي بإطار معدني وواجهة تحكم داكنة",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_678_cd475321.jpg",
+            alt: "غسالة أوتوماتيك فضية بنقشة زهور خفيفة وباب أمامي واسع وشاشة رقمية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_738_7ef227c2.jpg",
+            alt: "واجهة غسالة أوتوماتيك فضية بنقشة زهور ولوحة تحكم رقمية مضيئة",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_267_f08069dc.jpg",
+            alt: "غسالة أوتوماتيك رمادية داكنة بباب أمامي لامع ولوحة رقمية وسطية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_967_8f673dcb.jpg",
+            alt: "غسالة فوق أوتوماتيك فضية بغطاء علوي داكن ولوحة أزرار رقمية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234921_950_b0649311.jpg",
+            alt: "غسالة أوتوماتيك بيضاء بباب أمامي مغلفة ببلاستيك شفاف للحماية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234922_055_5d29584a.jpg",
+            alt: "غسالة أوتوماتيك بيضاء بباب أمامي ولوحة تحكم رقمية داكنة",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_782_8976a424.jpg",
+            alt: "غسالة أوتوماتيك بيضاء بلوحة تحكم علوية ومفتاح برامج دائري وباب أمامي",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234924_883_9a87c7d7.jpg",
+            alt: "غسالة أوتوماتيك فضية بزاوية جانبية مغلفة ببلاستيك شفاف للحماية",
+            caption: "",
+          },
+          {
+            src: "/assets/aistudio/IMG_20261127_234922_319_a5f9301a.jpg",
+            alt: "غسالة أوتوماتيك فضية بباب أمامي ولوحة تحكم سوداء مغلفة ببلاستيك شفاف",
+            caption: "",
+          },
+        ],
+        beforeAfter: [
+          {
+            before: {
+              src: "/assets/aistudio/IMG_20261127_235541_252_02b87854.jpg",
+              alt: "هيكل غسالة أوتوماتيك أبيض متآكل بالصدأ من الأعلى والجانب قبل الصيانة",
+            },
+            after: {
+              src: "/assets/aistudio/IMG_20261127_235540_554_5f5d9e58.jpg",
+              alt: "غسالة أوتوماتيك بيضاء بباب أمامي بإطار بيج ومفتاحي تحكم بعد التجديد والصيانة",
+            },
+            caption: "إصلاح وتجديد هيكل الغسالة الخارجي",
+          },
+          {
+            before: {
+              src: "/assets/aistudio/IMG_20261127_235540_701_2c7ffb4d.jpg",
+              alt: "غسالة أوتوماتيك قديمة بصدأ واضح وتقشر في الواجهة الأمامية قبل الصيانة",
+            },
+            after: {
+              src: "/assets/aistudio/IMG_20261127_235540_771_38dde871.jpg",
+              alt: "غسالة أوتوماتيك رمادية بباب أمامي معدني وواجهة تحكم مجددة بعد الصيانة",
+            },
+            caption: "معالجة الصدأ وتجديد جسم الغسالة بالكامل",
+          },
+        ],
+        workshop: [
+          {
+            src: "/assets/aistudio/ChatGPT_Image_Nov_28__2026__12_10_26_AM_73ce3613.jpg",
+            alt: "واجهة الورشة من الخارج وتظهر بالداخل لوحة العدة الزرقاء وقطع الغيار وغسالات بالمعرض",
+            caption: "من داخل الورشة ومنطقة العمل",
+          },
+          {
+            src: "/assets/aistudio/WhatsApp_Image_2026-11-28_at_12.07.53_AM__2__f0518ecc.jpeg",
+            alt: "مفاتيح تايمر ميكانيكية وأسلاك توصيل كهربائية لغسالة أثناء الفحص على طاولة العمل",
+            caption: "فحص وإصلاح التايمر والتوصيلات الكهربائية",
+          },
+          {
+            src: "/assets/aistudio/WhatsApp_Image_2026-11-28_at_12.07.53_AM__3__4a7e8b4b.jpeg",
+            alt: "هيكل خارجي لغسالة أوتوماتيك بعد دهانه باللون الرمادي داخل الورشة",
+            caption: "رش وتجديد هيكل الغسالة الخارجي",
+          },
+          {
+            src: "/assets/aistudio/WhatsApp_Image_2026-11-28_at_12.07.53_AM_01613573.jpeg",
+            alt: "صليبة حلة معدنية جديدة مع عمود الدوران أثناء التجهيز للتركيب على حلة الغسالة",
+            caption: "تركيب وتجهيز صليبة الحلة",
+          },
+          {
+            src: "/assets/aistudio/WhatsApp_Image_2026-11-28_at_12.07.53_AM__1__9077a008.jpeg",
+            alt: "الحلة الخارجية المفكوكة لغسالة من الخلف وتظهر فتحة الرولمان بلي وأطراف السخان أثناء الصيانة",
+            caption: "فك ومراجعة الحلة الخارجية وأجزاء السخان",
+          },
+        ],
+      };
+
+      (function () {
+        "use strict";
+
+        const PLACEHOLDER_COUNT = 3;
+        const PLACEHOLDER_LABEL = "الصور ستظهر هنا قريباً";
+        const THEME_STORAGE_KEY = "alhamd-theme";
+
+        /* Theme toggle with OS preference fallback and persistence */
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function getSavedTheme() {
+          try {
+            const saved = localStorage.getItem(THEME_STORAGE_KEY);
+            return saved === "dark" || saved === "light" ? saved : null;
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function applyTheme(theme) {
+          const isDark = theme === "dark";
+          document.documentElement.setAttribute(
+            "data-theme",
+            isDark ? "dark" : "light"
+          );
+          if (themeToggle) {
+            const label = isDark ? "تفعيل الوضع الفاتح" : "تفعيل الوضع الداكن";
+            themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+            themeToggle.setAttribute("aria-label", label);
+            themeToggle.setAttribute("title", label);
+          }
+        }
+
+        const initialTheme =
+          document.documentElement.getAttribute("data-theme") === "dark"
+            ? "dark"
+            : "light";
+        applyTheme(initialTheme);
+
+        if (themeToggle) {
+          themeToggle.addEventListener("click", function () {
+            const current =
+              document.documentElement.getAttribute("data-theme") === "dark"
+                ? "dark"
+                : "light";
+            const next = current === "dark" ? "light" : "dark";
+            try {
+              localStorage.setItem(THEME_STORAGE_KEY, next);
+            } catch (e) {}
+            applyTheme(next);
+          });
+        }
+
+        if (window.matchMedia) {
+          const darkMediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
+          const handleSystemThemeChange = function (event) {
+            if (!getSavedTheme()) {
+              applyTheme(event.matches ? "dark" : "light");
+            }
+          };
+          if (typeof darkMediaQuery.addEventListener === "function") {
+            darkMediaQuery.addEventListener("change", handleSystemThemeChange);
+          } else if (typeof darkMediaQuery.addListener === "function") {
+            darkMediaQuery.addListener(handleSystemThemeChange);
+          }
+        }
+
+        /* Lightbox elements and state */
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const lightboxCaption = document.getElementById("lightbox-caption");
+        const lightboxClose = document.getElementById("lightbox-close");
+        let lastTriggerEl = null;
+
+        function openLightbox(src, alt, caption, triggerEl) {
+          if (!lightbox || !lightboxImg) return;
+          lastTriggerEl = triggerEl || null;
+          lightboxImg.src = src;
+          lightboxImg.alt = alt || "";
+
+          if (lightboxCaption) {
+            if (caption) {
+              lightboxCaption.textContent = caption;
+              lightboxCaption.hidden = false;
+            } else {
+              lightboxCaption.textContent = "";
+              lightboxCaption.hidden = true;
+            }
+          }
+
+          lightbox.hidden = false;
+          document.body.classList.add("lightbox-open");
+          if (lightboxClose) {
+            lightboxClose.focus();
+          }
+        }
+
+        function closeLightbox() {
+          if (!lightbox || lightbox.hidden) return;
+          lightbox.hidden = true;
+          document.body.classList.remove("lightbox-open");
+          if (lightboxImg) {
+            lightboxImg.removeAttribute("src");
+            lightboxImg.alt = "";
+          }
+          if (lastTriggerEl && typeof lastTriggerEl.focus === "function") {
+            lastTriggerEl.focus();
+          }
+          lastTriggerEl = null;
+        }
+
+        if (lightbox) {
+          lightbox.addEventListener("click", function () {
+            closeLightbox();
+          });
+        }
+
+        if (lightboxClose) {
+          lightboxClose.addEventListener("click", function (event) {
+            event.stopPropagation();
+            closeLightbox();
+          });
+        }
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && lightbox && !lightbox.hidden) {
+            closeLightbox();
+          }
+        });
+
+        /* Build 3 CSS-only dashed placeholder cards when a gallery array is empty */
+        function createPlaceholderGrid() {
+          const grid = document.createElement("div");
+          grid.className = "placeholder-grid";
+
+          for (let i = 0; i < PLACEHOLDER_COUNT; i += 1) {
+            const card = document.createElement("div");
+            card.className = "placeholder-card";
+
+            const text = document.createElement("p");
+            text.className = "placeholder-text";
+            text.textContent = PLACEHOLDER_LABEL;
+
+            card.appendChild(text);
+            grid.appendChild(card);
+          }
+
+          return grid;
+        }
+
+        /* Build a clickable natural-ratio photo trigger button */
+        function createPhotoTrigger(src, alt, caption) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "photo-trigger";
+          btn.setAttribute(
+            "aria-label",
+            alt ? "عرض الصورة بالحجم الكامل: " + alt : "عرض الصورة بالحجم الكامل"
+          );
+
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = alt || "";
+          img.loading = "lazy";
+          img.decoding = "async";
+
+          btn.appendChild(img);
+          btn.addEventListener("click", function () {
+            openLightbox(src, alt, caption, btn);
+          });
+
+          return btn;
+        }
+
+        /* Render CSS-columns masonry gallery (inventory & workshop) */
+        function renderMasonryGallery(container, items) {
+          container.textContent = "";
+          if (!Array.isArray(items) || items.length === 0) {
+            container.appendChild(createPlaceholderGrid());
+            return;
+          }
+
+          const masonry = document.createElement("div");
+          masonry.className = "masonry-gallery";
+
+          items.forEach(function (item) {
+            if (!item || !item.src) return;
+
+            const figure = document.createElement("figure");
+            figure.className = "gallery-item";
+
+            figure.appendChild(
+              createPhotoTrigger(item.src, item.alt || "", item.caption || "")
+            );
+
+            if (item.caption) {
+              const figcaption = document.createElement("figcaption");
+              figcaption.className = "gallery-caption";
+              figcaption.textContent = item.caption;
+              figure.appendChild(figcaption);
+            }
+
+            masonry.appendChild(figure);
+          });
+
+          container.appendChild(masonry);
+        }
+
+        /* Render Before & After side-by-side pairs */
+        function renderBeforeAfterGallery(container, items) {
+          container.textContent = "";
+          if (!Array.isArray(items) || items.length === 0) {
+            container.appendChild(createPlaceholderGrid());
+            return;
+          }
+
+          const list = document.createElement("div");
+          list.className = "ba-list";
+
+          items.forEach(function (item) {
+            if (!item || !item.before || !item.after) return;
+
+            const card = document.createElement("article");
+            card.className = "ba-card";
+
+            const pair = document.createElement("div");
+            pair.className = "ba-pair";
+
+            const sides = [
+              { label: "قبل", data: item.before },
+              { label: "بعد", data: item.after },
+            ];
+
+            sides.forEach(function (side) {
+              const figure = document.createElement("figure");
+              figure.className = "ba-side";
+
+              const label = document.createElement("span");
+              label.className = "ba-label";
+              label.textContent = side.label;
+
+              figure.appendChild(label);
+              figure.appendChild(
+                createPhotoTrigger(
+                  side.data.src,
+                  side.data.alt || "",
+                  item.caption ? side.label + " — " + item.caption : side.label
+                )
+              );
+
+              pair.appendChild(figure);
+            });
+
+            card.appendChild(pair);
+
+            if (item.caption) {
+              const caption = document.createElement("p");
+              caption.className = "ba-caption";
+              caption.textContent = item.caption;
+              card.appendChild(caption);
+            }
+
+            list.appendChild(card);
+          });
+
+          container.appendChild(list);
+        }
+
+        function renderAllGalleries() {
+          const inventoryEl = document.getElementById("gallery-inventory");
+          const beforeAfterEl = document.getElementById("gallery-before-after");
+          const workshopEl = document.getElementById("gallery-workshop");
+
+          if (inventoryEl) {
+            renderMasonryGallery(inventoryEl, GALLERIES.inventory);
+          }
+          if (beforeAfterEl) {
+            renderBeforeAfterGallery(beforeAfterEl, GALLERIES.beforeAfter);
+          }
+          if (workshopEl) {
+            renderMasonryGallery(workshopEl, GALLERIES.workshop);
+          }
+        }
+
+        renderAllGalleries();
+      })();
+    </script>
+  </body>
+</html>

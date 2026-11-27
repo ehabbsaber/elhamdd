@@ -1,0 +1,6 @@
+{
+  "name": "ورشة الحمد لصيانة الغسالات",
+  "description": "موقع تعريفي لورشة الحمد لصيانة وبيع وشراء واستبدال الغسالات في السوق القديم بالمعادي، القاهرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
